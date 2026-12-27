@@ -1,0 +1,5 @@
+Algorithm,Service Order,Total Head Movement,Relative Efficiency (%),Performance
+FCFS,"[82, 170, 43, 140, 24, 16, 190]",642,32.4,Other
+SSTF,"[43, 24, 16, 82, 140, 170, 190]",208,100.0,Best
+SCAN,"[82, 140, 170, 190, 199, 43, 24, 16]",332,62.65,Other
+LOOK,"[82, 140, 170, 190, 43, 24, 16]",314,66.24,Other
